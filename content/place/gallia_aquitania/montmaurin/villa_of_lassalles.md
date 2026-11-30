@@ -3,17 +3,16 @@ slug: "d72f673ab1"
 type: garden
 title: Villa Of Lassalles
 latlon: [ 43.2202904764, 0.640976043224 ]
-jashemski-catalogue: AQU 20.1
+jashemski-catalogue: AQU 1.1
 author: Eric Morvillez, Clopper Almon 
-translator: Translator Name
-contributor: Eliza Bevington
-date: 2026-10-27
+contributor: Eliza Bevington, Alena Wigodner
+date: 2026-11-30
 
 draft: true
 ---
 <!-- Comments for above: 
-Latlon: TO DO: compare with document's given coordinates of N 43° 12.987'  E 0° 38.745' Elev 1027 feet
-Author: TO DO: authorship unclear -->
+Latlon: TODO: compare with document's given coordinates of N 43° 12.987'  E 0° 38.745' Elev 1027 feet
+Author: TODO: authorship unclear -->
 
 ## Dates
 According to Fouet, after a period of abandon between 285 and 325, there followed two phases of work,  the first in the time of Constantine and the second around the middle of the fourth century. The agricultural buildings, however, do not seem to have been used in the late period. Note that, in this chronology proposed by Fouet, the villa reached its final phase around the year 350... The general result of this work has been to recognize that the date given by Fouet for the second phase of the villa as “about 350” is considerably too early; an early fifth century date would be more plausible.
@@ -52,7 +51,7 @@ Continuing on ahead, we would have come into a second courtyard (11.5 x 12.1 m),
 Continuing on further east and up more steps we reach that space, the reception area [16, 17, 18].  This space was flanked by two rooms to the north and two to the south.  Given its elevated position,  it must have played a major role.  Fouet thought that [17] (5.1 x.6.55 m) was an open space, covered with a trellis, to be enjoyed in the summer.  The floor was covered with four large slabs of white marble with blue-gray veins; all four slabs were sawn from the same block to create a pattern with two axes of symmetry.  To either side, up one step, opened an elegant room with marble threshold, floor, and walls, with pilasters and roof sloped towards the central room. Two gutters made of *imbrix* tile still visible ran along the thresholds of [16] and [18] to carry rainwater to the space [19]. Fouet noted the possible presence of fountains in the northeast and southeast corners of room [17]; their presence cannot be verified today.  The state of the ruins does not allow a clear opinion to be formed on the function of this unusual space nor on the question of whether [17] was, in fact, open. 
 
 In the space [19] at the tip of the axis of the villa, Fouet saw a little garden, but this interpretation is open to question.  The level of the walls of [19] is about 2.9 meters below that of [17], and the apse has been much restored and shows several phases.  It is possible that this room belonged to a previous phase of the villa and was not part of the final structure. (See Morvillez, 2001, p. 37-38).
-Despite the very axial character of the villa, the visitor never had a perspective of the whole.	Rather, distinct spaces unfolded as one moved through the house. Very “mineralized” spaces with sumptuous marble revetments alternated with zones of luxuriant plantings.
+Despite the very axial character of the villa, the visitor never had a perspective of the whole.  Rather, distinct spaces unfolded as one moved through the house. Very “mineralized” spaces with sumptuous marble revetments alternated with zones of luxuriant plantings.
 
 The baths run off to the north from the northwest corner of the rooms around the rectangular peristyle.  They are connected to the main house by a courtyard with porticoes and a semicircular apse at the west end.  Fouet called the area “the nymphaeum”;  but in a recent careful restudy of this wing, A. Bouet (1997) argues that this name was inappropriate.  The porticoes had marble columns resting on a low wall. The eastern end of the open space [115] was paved with marble.  The western end, [114], was a pool 90 centimeters deep.  Finally, a little garden filled the center of the circular apse at the western end. There was perhaps a central fountain. Fouet thought there might have been a fountain with a water ladder in the northern portico at the opening towards room [132].  Bouet (pp. 220-221, Fig. 5) contends that this suggestion also should be forgotten.  There are, however, small semi-circles cut out of the edges of the steps which Fouet interpreted as a water ladder. They fit well with the water-ladder interpretation and otherwise make little sense.
 
@@ -66,7 +65,7 @@ On his plan, Fouet indicates “exterior gardens” accessible by the corridor [
 
 <!--
 ## Plans
-{{< image file="filename.jpg" caption="Plan of the Villa of Montmaurin at Lassalles, slightly adapted from G. Fouet.  Fouet believed that the plan described the villa in about the year 350.  A date some fifty years later is now thought more likely." credit="" alt="" >}}
+{{< image file="filename.jpg" caption="Plan of the Villa of Montmaurin at Lassalles, slightly adapted from G. Fouet.  Fouet believed that the plan described the villa in about the year 350.  A date some fifty years later is now thought more likely." credit="" alt="Plan of a large villa with several outdoor spaces" >}}
 -->
 
 <!--
@@ -78,26 +77,26 @@ On his plan, Fouet indicates “exterior gardens” accessible by the corridor [
 {{< image file="filename.jpg" caption="Montmaurin Nymphaeum (spaces [116] and [117]. Whether or not the area was a nymphaeum, the farther space, [116] was certainly for swimming and beyond it,  a garden." credit="Photograph  S.A.J. 1976" alt="photograph of the stone ruins in the garden with pillars and columns and some grass on the inside." >}} 
 {{< image file="filename.jpg" caption="Montmaurin, the marble-lined apse of room 117 and, on beyond,  the space of the presumed exterior gardens." credit="Photograph C.A. 2005" alt="photograph of a small portion of the stone ruins of the outer curve of the garden walls" >}} 
 {{< image file="filename.jpg" caption="Tuscan columns just east of the garden of the nymphaeum. They have become the symbol of the villa of Montmaurin." credit="Photograph C.A. 2005" alt="photograph of stone or marble collumns/pillars lining a wlakway in the garden" >}} 
-{{< image file="filename.jpg" caption="TO DO: add caption" credit="TO DO: determine credit" alt="an image of a 3D model recreation of the villa" >}} 
-{{< image file="filename.jpg" caption="TO DO: add caption" credit="TO DO: determine credit" alt="a black and white image of a 3D model recreation of the villa" >}} 
+{{< image file="filename.jpg" caption="TODO: add caption" credit="TODO: determine credit" alt="an image of a 3D model recreation of the villa" >}} 
+{{< image file="filename.jpg" caption="TODO: add caption" credit="TODO: determine credit" alt="a black and white image of a 3D model recreation of the villa" >}} 
 -->
-<!-- TO DO: Add image files -->
+<!-- TODO: Add image files -->
 
 ## Bibliography
 - Couret (Abbé). 1903. “Histoire de Montmaurin.” *Revue de Comminges* 18:41–55, 77–94, 129–48.  [(worldcat)](WORLDCAT_LINK_URL)
-<!-- TO DO: Unable to find in Worldcat -->
+<!-- TODO: Unable to find in Worldcat -->
 - Fouet, G. and M. Labrousse. 1949. “Découvertes Archéologiques en Nebouzan (Haute-Garonne) de 1945 à 1948.” *Gallia* 7(1):40–49.  [(worldcat)](https://search.worldcat.org/title/4650624370)
 - Fouet, G. 1953. “La Villa Romaine de Montmaurin à l’Issue des Fouilles de 1952.” In *Bulletin Archéologique du Comité des Travaux Historiques*, 269–74.  [(worldcat)](WORLDCAT_LINK_URL) 
-<!-- TO DO: unable to find exact edition in worldcat, only could find (https://search.worldcat.org/title/25802241) -->
+<!-- TODO: unable to find exact edition in worldcat, only could find (https://search.worldcat.org/title/25802241) -->
 - Fouet, G. 1983. La Villa Gallo-Romaine de Montmaurin (Haute-Garonne). Gallia suppl. 20. Paris: Éditions du Centre National de la Recherche Scientifique.  [(worldcat)](WORLDCAT_LINK_URL) 
-<!-- TO DO: unable to find exact edition in worldcat -->
+<!-- TODO: unable to find exact edition in worldcat -->
+- Morvillez, E. 1993. “Forme et Évolution des Salles de Réception des Grandes Demeures Tardives du Bassin Méditerranéen Occidental (IVe–VIe Siècles),” 160–66. Ph.D. diss, Paris 4 Sorbonne.  [(worldcat)](https://search.worldcat.org/title/70868564)
+- Morvillez, E. 1999. “Nouvelles Recherches sur l'Architecture de la Villa de Montmaurin: Les Informations Apportées par les Carnets de Fouilles de G. Fouet.” Mémoires de la Société Archéologique du Midi de la France 59:29–39.  [(worldcat)](WORLDCAT_LINK_URL)
+<!-- TODO: Unable to find in Worldcat -->
 - Pailler, J.M. 1987. “Montmaurin: A Garden Villa.” In Ancient Roman Villa Gardens, edited by E.B. MacDougall, 205–21. Dumbarton Oaks Colloquium on the History of Ancient Landscape Architecture 10. Washington, D.C.: Dumbarton Oaks Research Library and Collection.  [(worldcat)](https://search.worldcat.org/title/14411624)
-- Morvillez, E. 1993. “Forme et Évolution des Salles de Réception des Grandes Demeures Tardives du Bassin Méditerranéen Occidental (IVe–VIe Siècles),” 160–66. Ph.D. diss, Paris 4 Sorbonne.  [(worldcat)](WORLDCAT_LINK_URL)
-<!-- TO DO: Closest Worldcat link is as follows (https://search.worldcat.org/title/70868564)-->
 - Stirling, L.M. 1994. “Mythological Statuary in Late Antiquity: A case Study of Villa Decoration in Southwest Gaul,” 23–25, 162–85. Ph.D. diss., University of Michigan.  [(worldcat)](https://search.worldcat.org/title/34754862) 
 - Stirling, L.M. 1996. “Gods, Heroes, and Ancestors: Sculptural Decoration in Late Antique Aquitania.” Aquitania 14:209–30.  [(worldcat)](https://search.worldcat.org/title/82736534) 
 - Bouet, A. 1997–98. “Les Thermes de la Villa de Montmaurin (Haute Garonne) et la Pratique Balnéaire et Sportive dans l’Antiquité tardive.” Aquitania 15:213–44.  [(worldcat)](https://search.worldcat.org/title/9359600918) 
-- Morvillez, E. 1999. “Nouvelles Recherches sur l'Architecture de la Villa de Montmaurin: Les Informations Apportées par les Carnets de Fouilles de G. Fouet.” Mémoires de la Société Archéologique du Midi de la France 59:29–39.  [(worldcat)](WORLDCAT_LINK_URL)  
 
 
 ## Keywords
@@ -116,7 +115,7 @@ On his plan, Fouet indicates “exterior gardens” accessible by the corridor [
 
 
 ## Places
-places containing this garden will be listed automatically
+<!--places containing this garden will be listed automatically-->
 - {{< id vocab="Pleiades" id="249996" name="Montmaurin Gallo-Roman villa" >}}
-- {{< id vocab="TGN" id="" name="" >}}
+<!--- {{< id vocab="TGN" id="" name="" >}}-->
 
