@@ -4,7 +4,6 @@ type: garden
 title: Villa Du Palat
 latlon: [ 44.8854530, -0.1571450 ]
 author: Eric Morvillez, Clopper Almon
-translator: Translator Name
 contributor: Mara Babb, Alena Wigodner
 date: 2026-11-29
 
@@ -44,8 +43,8 @@ TODO: Add files
 
 
 ## Bibliography
-- Sion, H. 1994. “Gironde.” *Carte Archéologique de la Gaule* 33/1(286):197–207. [(worldcat)](https://search.worldcat.org/title/1606002847)
 - Balmelle, C. 2001. *Les Demeures Aristocratiques D’Aquitaine: Société et Culture de l’Antiquité Tardive dans le Sud-Ouest de la Gaule,* 141-42, 403-5, 452. Bordeaux: Ausonius. [(worldcat)](https://search.worldcat.org/title/49900666)
+- Sion, H. 1994. “Gironde.” *Carte Archéologique de la Gaule* 33/1(286):197–207. [(worldcat)](https://search.worldcat.org/title/1606002847)
 
 
 ## Keywords
