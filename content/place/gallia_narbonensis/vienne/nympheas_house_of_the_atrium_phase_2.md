@@ -3,7 +3,7 @@ slug: "3a5fde991b"
 type: garden
 title: Nympheas House Of The Atrium Phase 2
 latlon: [ 45.518175, 4.867858]
-jashemski-catalogue: NAR 21.2.2, NAR 21.2.5
+jashemski-catalogue: NAR 21.2
 author: Eric Morvillez, Clopper Almon
 translator: Translator Name
 contributor: Klaire Grimplin, Alena Wigodner
