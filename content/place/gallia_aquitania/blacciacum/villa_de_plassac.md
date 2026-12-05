@@ -58,3 +58,4 @@ In the east wing, the apartments were organized symmetrically on either side of 
 <!--- {{< id vocab="TGN" id="" name="" >}}
 -->
 
+<!--I found approximate latitude/longitude through Pleides. I had to sift through WorldCat to find the particular edition of the books to cite. I chose my keywords basically based on what showed up in my Garden (I didn't have many so it was pretty easy!)-->
