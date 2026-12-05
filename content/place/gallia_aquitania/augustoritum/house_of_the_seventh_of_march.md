@@ -36,8 +36,9 @@ Beyond a large *atrium* and a *tablinum* comes a first central peristyle [1] (25
 
 <!--
 ## Plans
-{{< image file="filename.jpg" caption="AQU 19.1.2: Limoges, House of the Nones of March" credit="Loustad 2000" alt="Plan of a house with a large courtyard" >}}
+{{< image file="filename.jpg" caption="" credit="" alt="" >}}
 -->
+<!--Note: in garden doc, AQU 19.1.2 is listed under House of the Nones of March, but the image appears to be House of the Opus Sectile (it's copied in that entry and reflects that description more closely)>
 
 <!--
 ## Images
