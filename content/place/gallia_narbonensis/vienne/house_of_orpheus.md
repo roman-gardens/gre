@@ -6,16 +6,17 @@ latlon: [ 45.5214, 4.8696 ]
 jashemski-catalogue: NAR 21.4
 author: Eric Morvillez, Clopper Almon
 translator: Translator Name
-contributor: Kristen Ruddy
-date: 2026-10-29
+contributor: Kristen Ruddy, Alena Wigodner
+date: 2026-12-05
 
 draft: true
 ---
 <!-- latlon is approximate>
-<!--TODO: authorship unclear>
+<!--TODO: authorship unclear-->
 
 ## Dates
 <!-- For now, include dates exactly as written in the document. We will revisit the question of date formatting once more data have been collected.  If no date, use "unspecified" -->
+Unspecified
 
 ## Excavation Dates
 1859-1880
@@ -31,14 +32,14 @@ This house in the Champ de Mars was partially excavated between 1859 and 1880 an
 
 <!--
 ## Plans
-{{< image file="filename.jpg" caption="" credit="" alt="" >}}
+{{< image file="filename.jpg" caption="NAR 21.4.1: Vienne, House of Orpheus." credit="Adapted from A. Bouet" alt="Plan of a long villa along a road" >}}
 -->
+<!--TODO: add file-->
 
 <!--
 ## Images
-{{< image file="filename.jpg" caption="" credit="" alt="" >}}
-There is no caption or credit for the image
-TODO: add file-->
+{{< image file="filename.jpg" caption="" credit="" alt="" >}}-->
+
 
 
 ## Bibliography
@@ -54,4 +55,4 @@ TODO: add file-->
 - {{< keyword "pools" >}}
 
 ## Places
-- {{< id vocab="TGN" id="" name="" >}}
+<!--- {{< id vocab="TGN" id="" name="" >}}-->
