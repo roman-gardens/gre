@@ -5,15 +5,15 @@ title: House Of The Dove
 latlon: [ 45.53450, 4.85862 ]
 author: Eric Morvillez, Clopper Almon
 translator: Translator Name
-contributor: Stella Potenza
-date: 2026-06-03
+contributor: Stella Potenza, Alena Wigodner
+date: 2026-12-05
 
 draft: true
 ---
 <!-- TODO: authorship unclear!-->
 
 ## Dates
-unspecified 
+Occupied at the beginning of the third century, through previous phases are probable
 <!-- For now, include dates exactly as written in the document. We will revisit the question of date formatting once more data have been collected.  If no date, use "unspecified" -->
 
 ## Excavation Dates
@@ -29,35 +29,32 @@ Situated in the suburban quarter on the right bank of the Rhone, 160 meters west
 ## Maps
 {{< image file="filename.jpg" caption="" credit="" alt="" >}}
 -->
-<!-- TO DO: add file, add image credit --!>
 
 <!--
 ## Plans
 {{< image file="filename.jpg" caption="" credit="" alt="floorplan of the House of the dove" >}}
 -->
-<!-- TO DO: add file, add image credit --!>
+<!-- TODO: add file, add caption, add image credit --!>
 
 <!--
 ## Images
 {{< image file="filename.jpg" caption="" credit="" alt="" >}}
 -->
-<!-- TO DO: add file, add image credit -->
+
 
 ## Bibliography
-- J. Lancha, Recueil général des mosaïques  de la Gaule, III, Narbonnaise,    2, Xème supplément à Gallia, Paris, 1981, n° 403-410, p. 286-298 ; Maison 1996, t.II,  p. 388-391. [(worldcat)](https://search.worldcat.org/title/862302961)
-
+- Lancha, J. 1981. *Recueil Général des Mosaïques de la Gaule, III: Province de Narbonnaise.* Volume 2 (Vienne), 286–98 (n° 403-410). *Gallia* suppl. 10. Paris: Éditions CNRS. [(worldcat)](https://search.worldcat.org/title/862302961)
+- Maison 1996, t.II,  388-91. <!--TODO: identify source-->
 
 
 ## Keywords
 - {{<keyword "peristyles" >}}
-- {{<keyword "pool" >}}
-- {{<keyword "corridor" >}}
-- {{<keyword "pavements" >}}
-- {{<keyword "garden" >}}
+- {{<keyword "pools" >}}
+- {{<keyword "corridors" >}}
 
 
 ## Places
-places containing this garden will be listed automatically
+<!--places containing this garden will be listed automatically
 - {{< id vocab="Pleiades" id="" name="" >}}
-- {{< id vocab="TGN" id="" name="" >}}
+- {{< id vocab="TGN" id="" name="" >}}-->
 
