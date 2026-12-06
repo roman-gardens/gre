@@ -4,8 +4,8 @@ type: place
 title: Germania Inferior
 author: Maureen Carroll
 contributor: David Ratzan, Jane Millar, Keith Jenkins
-date: 2021-04-21
-draft: true
+date: 2026-10-01
+draft: false
 ---
 
 ## Province Description
