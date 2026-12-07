@@ -2,19 +2,19 @@
 slug: "d4e9cec0b9"
 type: garden
 title: House Of The Small Viridarium
-latlon: [ 0, 0 ]
-author: Jean-Pierre Loustaud
+latlon: [ 45.824744, 1.259890 ]
+author: Eric Morvillez, Clopper Almon
 translator: Translator Name
 contributor: Derek Ngombu
 date: 2026-05-07
 
 draft: true
 ---
-
+<!--TODO: Authorship unclear
+Coordinates approximated; a point west of the Augustoritum forum-->
 ## Dates
 <!-- For now, include dates exactly as written in the document. We will revisit the question of date formatting once more data have been collected.  If no date, use "unspecified" -->
-Discovered in the course of a campaign of excavations in 1928
-
+Unspecified
 ## Excavation Dates
 <!-- format as YYYY, or YYYY-YYYY -->
 **1928**
@@ -33,20 +33,19 @@ Discovered in the course of a campaign of excavations in 1928, this house occupi
 
 <!--
 ## Plans
-{{< image file="filename.jpg" caption="Limoges, House of the Small Viridarium.  From Limoges Antique." credit="" alt="shows the outside plan on the building and measurements" >}}
+{{< image file="filename.jpg" caption="Limoges, House of the Small Viridarium." credit="Loustad 2000" alt="shows the outside plan on the building and measurements" >}}
 TODO: add image file,
 -->
 
 <!--
 ## Images
-{{< image file="filename.jpg" caption="" credit="From Limoges Antique." alt=""  >}}
+{{< image file="filename.jpg" caption="" credit="" alt=""  >}}
 TODO: add image file, 
 -->
 
 
 ## Bibliography
-- Loustaud, J.P. 2000. *Limoges Antique*. *Travaux d’Archéologie Limousine* suppl. 5, 210. Limoges: Association des Antiquités Historiques du Limousin.
- [(worldcat)](https://search.worldcat.org/title/468151033?oclcNum=468151033)
+- Loustaud, J.P. 2000. *Limoges Antique*. *Travaux d’Archéologie Limousine* suppl. 5, 210. Limoges: Association des Antiquités Historiques du Limousin. [(worldcat)](https://search.worldcat.org/title/468151033?oclcNum=468151033)
 
 
 

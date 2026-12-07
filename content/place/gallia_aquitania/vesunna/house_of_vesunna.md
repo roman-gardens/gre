@@ -6,21 +6,22 @@ latlon: [45.1840395, 0.721699]
 jashemski-catalogue: AQU 18.1
 author: Eric Morvillez, Clopper Almon
 translator: Translator Name
-contributor: Hannah Retzer
-date: 2026-05-07
+contributor: Hannah Retzer, Alena Wigodner
+date: 2026-12-05
 
 draft: true
 ---
 <!--TODO: authorship unclear-->
 
 ## Dates
-estimated middle of the first century CE
+Constructed around the middle of the first century CE
 
 ## Excavation Dates
 1959-2000
 
 ## Garden Description
 The house was constructed around the middle of the first century on the remains of a building from the beginning of the history of the town in the Augustan age.  It went through three principal phases and reached, at its maximum extent, an area of 4200 square meters. (We will follow the evolution and chronology proposed by Claudine Girady in *Aquitania* 2003.)  In all phases, the entrance was from a portico-bordered  *decumanus* on the north.  The zone along this route is known only partially and cannot be precisely followed through the phases.
+
 Phase I.  The first phase was  a vast domus organized around a  court or garden of 970 square meters  closed on the south by a wall and bordered on the three other sides by porticoes 3.3 meters wide. Counting the porticoes, the space was 37.5 x 37.0 meters.  The rooms, including a large reception room [10], wrapped in an L around the north and east sides. At least the east portico was paved, for the imprint of the stones was found.  There were numerous graffiti on the paintings on the walls of the porticoes [6] around the courtyard or garden.  Isolated letters, words, and even texts of several lines accompanied scenes of gladiatorial combats and contests between men and beasts. 
 
 Phase II.  Towards the end of the first century, the enclosing wall on the south was torn down to be rebuilt.  Rooms were added along the west side, encroaching on the garden, which was reduced to 760 square meters. Possibly, but not probably, there were rooms added on the south as well.  From fragments, we know that the decoration of this period included a life-sized scene of gladiatorial combats with at least a dozen human figures plus a number of animals, probably from scenes of hunting in the arena. The pictures were accompanied by inscriptions.  A. Barbet, who has recently published this material, believes that the whole painting was some five meters high, with figures arranged in two or three bands.  The painting must date from before the middle of the second century, when this phase of the house was destroyed.  It is not totally clear where this grand composition was, for we know it only from fragments.  Based on some Pompeian examples, however, Barbet tentatively places it on the south wall of the garden, a location which would preclude rooms having been added there in this phase. 
@@ -73,16 +74,11 @@ To exhibit the remains to best advantage, the Museum of Vesunna has to show a co
 <!--TODO: Some of the French titles were a little blurry in the provided pictures. The French may therefore have misspellings or missing accents. I did the best I was able to interpret.-->
 
 ## Bibliography
-- Barrière, C. 1996. *“Domus Pompeia”: Fouilles de la Villa des Bouquets à Périgueux.* 2nd suppl. Périgueux: Document d’Archéologie et d’Histoire Périgourdines. [(worldcat)](https://search.worldcat.org/title/466922983)
-
-- Bouet, A. 2001. “Les Collèges dans la Ville Antique: Le Cas des *Subaediani.” Revue Archéologique* 2/2001:227–78. [(worldcat)](https://search.worldcat.org/title/7481160760)
-
 - Barbet, A. C. Girardy-Caillat, and J.-P. Bost. 2003. “Peintures de Périgueux. Édifice de la Rue des Bouquets ou de la Domus de Vésone.” *Aquitania* 19:81–126. [(worldcat)](https://search.worldcat.org/title/9359457865)
-
 - Barbet, A., F. Monier, J.-P. Bost, M. Sterneberg et al. 2004. “Peintures de Périgueux. Édifice de la Rue des Bouquets ou la Domus de Vésone II: Les Peintures Fragmentaires." *Aquitania* 20:149–219.[(worldcat)](https://search.worldcat.org/title/9359467734)
-
+- Barrière, C. 1996. *“Domus Pompeia”: Fouilles de la Villa des Bouquets à Périgueux.* 2nd suppl. Périgueux: Document d’Archéologie et d’Histoire Périgourdines. [(worldcat)](https://search.worldcat.org/title/466922983)
+- Bouet, A. 2001. “Les Collèges dans la Ville Antique: Le Cas des *Subaediani.” Revue Archéologique* 2/2001:227–78. [(worldcat)](https://search.worldcat.org/title/7481160760)
 - Girardy-Caillat, C. 1998. *Périgueux Antique.* Guides Archéologiques de la France. Paris: Éditions du Patrimoine. [(worldcat)](https://search.worldcat.org/title/40173502)
-
 - Girardy-Caillat, C. 1996. “Périgueux.” In P. Garmy and L. Maurin, *Enceintes Romaines d'Aquitaine: Bordeaux, Dax, Périgueux, Bazas,* edited by P. Garmy and L. Maurin, 128–54. Documents d'Archéologie Française 53. Paris: Éditions de la Mison des Sciences de l’Homme. [(worldcat)](https://search.worldcat.org/title/1366494504)
 
 <!--TODO: identify reference-->
@@ -97,6 +93,6 @@ To exhibit the remains to best advantage, the Museum of Vesunna has to show a co
 ## Places
 places containing this garden will be listed automatically
 - {{< id vocab="Pleiades" id="138650" name="Vesunna" >}}
-- {{< id vocab="TGN" id="" name="" >}}
+<!--- {{< id vocab="TGN" id="" name="" >}}-->
 
 <!--TODO: I have not filled out an id for TGN because I am unsure what this reference site is.-->

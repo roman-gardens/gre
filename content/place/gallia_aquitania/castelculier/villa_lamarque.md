@@ -3,16 +3,15 @@ slug: "942e967fc3"
 type: garden
 title: Villa Lamarque
 latlon: [ 44.175970662, 0.698189418939 ]
-jashemski-catalogue: AQU 14.0.1, 14.0.2
+jashemski-catalogue: AQU 14.0
 author: Eric Morvillez, Clopper Almon
 translator: Translator Name
-contributor: Rena Katz
-date: 2026-10-27
+contributor: Rena Katz, Alena Wigodner
+date: 2026-12-03
 
 draft: true
 ---
  <!-- TODO: authorship unclear -->
- <!-- interesting to note that this garden had two jashemski catalogue numbers listed, so I put both of them above -->
  
 ## Dates
 <!-- For now, include dates exactly as written in the document. We will revisit the question of date formatting once more data have been collected.  If no date, use "unspecified" -->
@@ -41,13 +40,10 @@ In late antiquity, the residence occupied 1.5 hectares and included two vast cou
 
 <!--
 ## Plans
-{{< image file="filename.jpg" caption="Castelculier. Villa de Lamarque. Plan des fouilles (1995)" credit="" alt="Plans of the villa based on excavations" >}}
-{{< image file="filename.jpg" caption="Castelculier. Lamarque. Plan restitué de l'état 1 et de l'état 2" credit="" alt="More plans placed on top the excavation plans from previous plan" >}}
- TODO: add files, add image credits for both plans (unsure of the exact citation for these)
- first image says "par Ph. Jacques (d'aprés Fages 1995 [CAG, 47], 186, fig 123)."
- second image says "par Ph. Jacques (d'aprés Fages 1995 [CAG, 47], 186, fig 124)."
+{{< image file="filename.jpg" caption="Castelculier. *Villa de Lamarque.* Plan des fouilles (1995) par Ph. Jacques (d'après Fages 1995 [*CAG, 47], 186, fig.123)" credit="Balmelle 2001, 349" alt="Plans of the villa based on excavations" >}}
+{{< image file="filename.jpg" caption="Castelculier, *Lamarque*. Plan restitué de l'état 1 et de l'état 2, par Ph. Jacques (d'aprés Fages 1995 [CAG, 47], 186, fig 124)." credit="Balmelle 2001, 349" alt="More plans placed on top the excavation plans from previous plan" >}}-->
 
- both images are diagrams/plans of the villa and the excavations, helpful to visualize what it looked like and where the garden might have been
+ <!--both images are diagrams/plans of the villa and the excavations, helpful to visualize what it looked like and where the garden might have been
 -->
 
 <!--
@@ -57,19 +53,14 @@ In late antiquity, the residence occupied 1.5 hectares and included two vast cou
 
 
 ## Bibliography
-- Centre Nationale de la Recherche Scientifique. 1988. *Gallia Informations*, 139–42. 1987–88 vol. 1. Paris: Éditions du CNRS.
-<!-- TODO: identify bibliography link -->
-- Centre Nationale de la Recherche Scientifique. 1991. *Gallia Informations*, 89–91. 1991 vol. 1. Paris: Éditions du CNRS.
-<!-- TODO: identify bibliography link -->
+- Balmelle, C. 2001. *Les Demeures Aristocratiques D’Aquitaine: Société et Culture de l’Antiquité Tardive dans le Sud-Ouest de la Gaule,* 89, 348-51, plan p. 448. Bordeaux: Ausonius. [(worldcat)](https://search.worldcat.org/title/49900666) 
+- Centre Nationale de la Recherche Scientifique. 1988. *Gallia Informations*, 139–42. 1987–88 vol. 1. Paris: Éditions du CNRS.<!-- TODO: identify bibliography link -->
+- Centre Nationale de la Recherche Scientifique. 1991. *Gallia Informations*, 89–91. 1991 vol. 1. Paris: Éditions du CNRS.<!-- TODO: identify bibliography link -->
 - Coupry, M.J. 1963. “Circonscription de Bordeaux,” 528–29. *Gallia* 21(2):505–36. [(worldcat)](https://search.worldcat.org/title/732430579)
-- Jacques, P. 1995. “Castelculier: Villa Gallo-Romaine.” In *Bilan Scientifique de la Région Aquitaine*, 1994 edition, 88–9.  Bordeaux: Service Régional de l’Archéologie. [(worldcat)](https://search.worldcat.org/title/929762394)
-- Jacques, P. 1998. “Castelculier: Lamarque.” In *Bilan Scientifique de la Région Aquitaine*, 1998 edition, 100-3.  Bordeaux: Service Régional de l’Archéologie.
-<!-- TODO: identify bibliography link -->
 - Fages, B. Carte *Archéologique de la Gaule* 47:184–95. [(worldcat)](https://search.worldcat.org/title/1507315063)
-- *Demeures* p. 89, 348-351, plan p. 448
-<!-- TODO: identify bibliography link -->
-- Francis Stephanus and Phillippe Jacques, an undated report on the salvage excavations, found in the library in Castelculier.
-<!-- TODO: identify bibliography link -->
+- Jacques, P. 1995. “Castelculier: Villa Gallo-Romaine.” In *Bilan Scientifique de la Région Aquitaine*, 1994 edition, 88–9.  Bordeaux: Service Régional de l’Archéologie. [(worldcat)](https://search.worldcat.org/title/929762394)
+- Jacques, P. 1998. “Castelculier: Lamarque.” In *Bilan Scientifique de la Région Aquitaine*, 1998 edition, 100-3.  Bordeaux: Service Régional de l’Archéologie.<!-- TODO: identify bibliography link -->
+- Francis Stephanus and Phillippe Jacques, an undated report on the salvage excavations, found in the library in Castelculier.<!-- TODO: identify bibliography link -->
 
 <!-- a lot of the bibliography sourcees I was unable to find the correct editions (or year) on worldcat -->
 

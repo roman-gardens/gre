@@ -3,11 +3,11 @@ slug: "3a5fde991b"
 type: garden
 title: Nympheas House Of The Atrium Phase 2
 latlon: [ 45.518175, 4.867858]
-jashemski-catalogue: NAR 21.2.2, NAR 21.2.5
+jashemski-catalogue: NAR 21.2
 author: Eric Morvillez, Clopper Almon
 translator: Translator Name
-contributor: Klaire Grimplin
-date: 2026-10-29
+contributor: Klaire Grimplin, Alena Wigodner
+date: 2026-12-03
 
 draft: true
 ---
@@ -44,6 +44,7 @@ In a second phase, the north house was reworked.  Its peristyle was enlarged to 
 A painting of a stilt walking on a red ochre ground amid plants was found on the south wall of the garden. This type of décor is usual on the internal walls of a peristyle.  The painting had a height of at least 72.5 centimeters, but the passageways around [9ter] are not well known.  This painting encroaches on the space of room [8], which kept its simple preexistent decor. 
 
 A. Pelletier tends to place the third phase between at the end of the first or beginning of the second century, but Alix Barbet assigns the painting of the stilt on red background to the epoch of Vespasian.
+
 The site was apparently abandoned at the end of the second century.   
 
 <!--There is lots of debate about not only the description of the structure and garden but also the dates of contstruction for each phase. I wanted to ensure the debate is preserved, so future researchers or viewers understand the conversation is still ongoing and nothing can be known for fact, only educated guesses can be made. Choosing between sides or watering down opinions from my non expert perspective would be irresponsible, so all wording was kept exact and intact, even if its self contradicting. -->
@@ -55,14 +56,14 @@ The site was apparently abandoned at the end of the second century.
 
 <!--
 ## Plans
-{{< image file="filename.jpg" caption="Fig. 26.2 - Vienne, Les Nymphéas 1977: plan des éstas 1 et 2" credit="(d'après Pelletier 1981, 24 et 29)" alt="A black and whtie plan with numbered sections of the first and second structures seperately with a small map, north marker and a scale." >}}
+{{< image file="filename.jpg" caption="Vienne, Les Nymphéas 1977: plan des éstas 1 et 2" credit="Bouet 2003, fig. 262 (d'après Pelletier 1981, 24 et 29)" alt="A black and white plan with numbered sections of the first and second structures seperately with a small map, north marker and a scale." >}}
 
-{{< image file="filename.jpg" caption="Fig. 10. - Plan des vestiges" credit="(2^e état)" alt="A black and white plan with each room labeled with numbers and a separate north marker." >}}
+{{< image file="filename.jpg" caption="Fig. 10. - Plan des vestiges (2^e état)" credit="" alt="A black and white plan with each room labeled with numbers and a separate north marker." >}}
 
-{{< image file="filename.jpg" caption="Fig. 13. - Plan des vestiges. Fig. 14. - Coupe selon A B." credit="(3^e état)" alt="The top is a black and white plan with numbered sections and a North marker and a scale as well as points marked A and B. The bottom is a black and white graph, showing the height of the structure from point A on the left to point B on the right, spanning 35 m in total with a shaded key and various labels." >}}
+{{< image file="filename.jpg" caption="Fig. 13. - Plan des vestiges (3^e état). Fig. 14. - Coupe selon A B." credit="" alt="The top is a black and white plan with numbered sections and a North marker and a scale as well as points marked A and B. The bottom is a black and white graph, showing the height of the structure from point A on the left to point B on the right, spanning 35 m in total with a shaded key and various labels." >}}
 -->  
 
-<!-- TODO: add file for all three plans-->
+<!-- TODO: add file for all three plans, add credit for figs. 10-13-->
 
 <!--
 ## Images
@@ -73,13 +74,10 @@ The site was apparently abandoned at the end of the second century.
 ## Bibliography
  - Barbet, A. 1981. “Les Peintures Murales en Place aux Nymphéas." *Monuments et Mémoires de la Fondation Eugène Piot* 64:48–83.
 [(worldcat)](https://search.worldcat.org/title/5549458222)
-
 - Bouet, A. 2003. *Les Thermes Privés e Publics en Gaule Narbonnaise.* Volume 2 (catalogue, coll.), 354–56, fig. 262–63. Rome: École Française de Rome.
 [(worldcat)](https://search.worldcat.org/title/743065630)
-
 - Lancha, J. 1981. “Les Pavements du Site des Nymphéas.” *Monuments et Mémoires de la Fondation Eugène Piot* 64:84–103.
 [(worldcat)](https://search.worldcat.org/title/5549458225)
-
 - Pelletier, A. 1981. “Chantier des Nymphéas: Les Fouilles.” *Monuments et Mémoires de la Fondation Eugène Piot* 64:17–41.
  [(worldcat)](https://search.worldcat.org/title/5549458222)
 

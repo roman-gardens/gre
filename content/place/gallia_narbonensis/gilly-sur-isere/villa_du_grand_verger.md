@@ -4,9 +4,9 @@ type: garden
 title: Villa Du Grand Verger
 latlon: [ 45.657100, 6.340859 ]
 author: Eric Morvillez, Emilie Chestillan
-translator: Unspecified
-contributor: Tate Hancock
-date: 2026-10-27
+translator: Translator Name
+contributor: Tate Hancock, Alena Wigodner
+date: 2026-12-03
 
 draft: true
 ---
@@ -42,20 +42,14 @@ In room C and especially in room L were found leguminous seeds carbonized at the
 
 ## Bibliography
 - Barthélémy, H. 1986. “Un Site Gallo-Romain Alpin: Gilly (Savoie).” *Révue Archéologique de Narbonnaise* 19:211–44. [(worldcat)](https://search.worldcat.org/title/4797757924?oclcNum=4797757924)
-- Lavagne, H. 1967. *Recueil Général des Mosaïques de la Gaule. III: Province de Narbonnaise.* Volume 3, 43–54 (n° 480-483). Paris: Éditions du CNRS. [(worldcat)](WORLDCAT_LINK_URL)
-
-<!-- TODO: Find worldcat link-->
-
-- Remy, B., F. Ballet, and F. Ferber. 1996. *Carte Archéologique de la Gaule* 73(124):168–68. [(worldcat)](WORLDCAT_LINK_URL)
-
-<!-- TODO: Find worldcat link-->
-
+- Lavagne, H. 1967. *Recueil Général des Mosaïques de la Gaule. III: Province de Narbonnaise.* Volume 3, 43–54 (n° 480-483). Paris: Éditions du CNRS. [(worldcat)](WORLDCAT_LINK_URL)<!-- TODO: Find worldcat link-->
+- Remy, B., F. Ballet, and F. Ferber. 1996. *Carte Archéologique de la Gaule* 73(124):168–68. [(worldcat)](WORLDCAT_LINK_URL)<!-- TODO: Find worldcat link-->
 - Bouet, A. 2003. *Les Thermes Privés e Publics en Gaule Narbonnaise.* Volume 2 (catalogue, coll.), 126–28, fig. 83–4. Rome: École Française de Rome. [(worldcat)](https://search.worldcat.org/title/56614425)
 
 
 
 ## Keywords
-- {{< keyword "Opus sectile" >}}
+- {{< keyword "opus sectile" >}}
 - {{< keyword "colonnades" >}}
 - {{< keyword "stylobates" >}}
 - {{< keyword "sundials" >}}
@@ -64,6 +58,6 @@ In room C and especially in room L were found leguminous seeds carbonized at the
 
 ## Places
 places containing this garden will be listed automatically
-- {{< id vocab="Pleiades" id="" name="" >}}
-- {{< id vocab="TGN" id="" name="" >}}
+<!--- {{< id vocab="Pleiades" id="" name="" >}}
+- {{< id vocab="TGN" id="" name="" >}}->>
 

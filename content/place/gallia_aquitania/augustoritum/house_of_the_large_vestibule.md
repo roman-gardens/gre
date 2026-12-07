@@ -2,11 +2,10 @@
 slug: "11d4d33aa0"
 type: garden
 title: House Of The Large Vestibule
-latlon: [ 36.8532, 10.3328 ]
+latlon: [ 45.825447, 1.259925 ]
 author: Eric Morvillez, Clopper Almon
-translator: Translator Name
-contributor: Evan Dell
-date: 2026-10-27
+contributor: Evan Dell, Alena Wigodner
+date: 2026-11-30
 
 draft: true
 ---
@@ -28,15 +27,14 @@ This house was discovered in the quarter of the multimedia library, northwest of
 {{< image file="filename.jpg" caption="" credit="" alt="" >}}
 -->
 
-<!--
+
 ## Plans
-{{< image file="filename.jpg" caption="" credit="" alt="" >}}
+<!--{{< image file="filename.jpg" caption="" credit="" alt="" >}}
 
-TODO: add file, credit
+TODO: add file, credit-->
 
-{{< image file="" caption="Cardo Maximus" credit="" alt="Diagram of house blueprint" >}}
+{{< image file="" caption="House of the Large Vestibule" credit="Loustad 2000, 206" alt="Diagram of house blueprint" >}}
 
--->
 <!--
 ## Images
 {{< image file="filename.jpg" caption="" credit="" alt="" >}}
@@ -46,18 +44,15 @@ TODO: add file, credit
 ## Bibliography
 <!-- BIB_ENTRY [(worldcat)](WORLDCAT_LINK_URL)
 -->
-Loustaud, J.P. 2000. *Limoges Antique. Travaux d’Archéologie Limousine* suppl. 5, 205–208. Limoges: Association des Antiquités Historiques du Limousin. [(worldcat)](https://worldcat.org "WorldCat search for Limoges Antique")
+Loustaud, J.P. 2000. *Limoges Antique. Travaux d’Archéologie Limousine* suppl. 5, 205–208. Limoges: Association des Antiquités Historiques du Limousin. [(worldcat)](https://search.worldcat.org/title/54905887) 
 
 ## Keywords
 <!-- {{< keyword "example" >}}
 -->
-- {{< keyword "garden" >}}
-- {{< keyword "portico" >}}
-- {{< keyword "vestibule" >}}
-- {{< keyword "interior court" >}}
-- {{< keyword "cubbyholes" >}}
+- {{< keyword "porticoes" >}}
+- {{< keyword "vestibules" >}}
 
 ## Places
-<!--places containing this garden will be listed automatically
+<!--places containing this garden will be listed automatically-->
 - {{< id vocab="Pleiades" id="" name="" >}}
 - {{< id vocab="TGN" id="" name="" >}}
