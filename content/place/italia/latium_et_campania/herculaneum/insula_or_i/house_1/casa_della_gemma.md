@@ -2,12 +2,11 @@
 slug: "3874a10bf6"
 type: garden
 title: Casa della Gemma (Or. I.1)
-latlon: [ 40.805304, 14.347057 ]
+latlon: [ 40.805238, 14.347181 ]
 author: Wilhelmina Jashemski
 contributor: Yifan Li, Chiara Romano
 jashemski-catalogue: 559
 date: 2021-04-21
-
 draft: false
 ---
 
@@ -15,39 +14,19 @@ draft: false
 
 Unspecified
 
-<!--
-## Province
-
-- [Italia]({{<relref "../../..">}})
-- {{< id vocab="Pleiades" id="1052" name="Italia" >}}
-
-## Location
-
-- [Herculaneum]({{<relref "../..">}})
-- {{< id vocab="Pleiades" id="432873" name="Herculaneum" >}}
-
-## Location Description
-
-An ancient Roman town of Campania destroyed by the eruption of Mt. Vesuvius in 79 CE. Named as a UNESCO World Heritage Site in 1997.
-
-## Insula
-
-## House
-
-[House 1]({{<relref ".">}})
-## Garden
-
-Casa della Gemma (A)-->
-
 ## Garden Description
 
 This garden (a) is built partially into the edge of the hill and partially on vaults. A square opening enclosed by a high wall in the center of the garden supplies light to the floor below, shared by both the Casa della Gemma with windows on three sides and the Casa del Rilievo di Telefo next door with windows on one side. The garden was perhaps jointly owned, although neither had an entrance into the area. Three sides of the garden had large raised gutters 0.74 m wide; 0.70 m high which collected roof water and conveyed it to a cistern in the *atrium* of Casa della Gemma. A sundial is located in this garden.
 
-
 ## Plans
 
-{{< image file="h_orientalis_1_1_3_a.jpg" caption="Plan of the new excavations of Herculaneum (Maiuri, Herculaneum)" credit="" alt="" >}}
-{{< image file="herculaneum_i.1_a.jpg" caption="Herculaneum - insula orientalis I. 1-3" credit="" alt="" >}}
+{{< image file="h_orientalis_1_1_3_a.jpg" caption="Plan of Herculaneum ins. or. I.1-3, highlighting the garden location (a)" credit="Maiuri 1989" alt="" >}}
+{{< image file="herculaneum_i.1_a.jpg" caption="Plan of Herculaneum, highlighting the location of the garden in insula orientalis I" credit="" alt="" >}}
+
+<!--
+TODO: The arrow on the 1st plan points east, not north.  Re-do?
+  The 2nd plan lacks a north arrow, and covers all of Herculaneum, with this garden in green.
+-->
 
 ## Images
 
@@ -74,5 +53,4 @@ This garden (a) is built partially into the edge of the hill and partially on va
 
 ## Places
 
-- {{< id vocab="Pleiades" id="432873" name="Herculaneum" >}}
-- {{< id vocab="TGN" id="757666490" name="Casa della Gemma" >}}
+- {{< id vocab="Pleiades" id="757666490" name="House of the Gem" >}}
